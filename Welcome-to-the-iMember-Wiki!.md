@@ -1,5 +1,5 @@
 # iMember
-The app that helps you remember
+The app that helps you remember!
 
 ## Feature List
 ### Minimum Features
