@@ -58,4 +58,9 @@
 * As a logged in user, I want to be able to edit a task I have already created
     * By clicking on the task in any of my lists
         * And editing any of the values from Create Task
+
+### Delete Task
+   * As a logged in user, I want to be able to delete a task.
+       * By clicking a task in any of my lists and clicking a delete button
+       * User will then get a deletion confirmation notification upon deletion
   
