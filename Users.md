@@ -28,7 +28,8 @@
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
     * While on any page of the site
         * I can log out of my account and be redirected to the front page with the login, signup, and demo user button.
-            *o that I can easily log out to keep my information secure.
+            * so that I can easily log out to keep my information secure.
+            * User will receive a logout confirmation notification upon logging out.
             
 ## iMember
 
@@ -55,4 +56,4 @@
 ### Edit Task
 * As a logged in user, I want to be able to edit a task I have already created
     * By clicking on the task in any of my lists
-        *And editing any of the values from Create Task
+        * And editing any of the values from Create Task
