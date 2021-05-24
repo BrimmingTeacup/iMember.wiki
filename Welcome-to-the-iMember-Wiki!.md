@@ -1,8 +1,8 @@
-#iMember
+# iMember
 The app that helps you remember
 
-##Feature List
-###Minimum Features
+## Feature List
+### Minimum Features
 1. Add Tasks
 2. Delete Tasks
 3. Edit Tasks
@@ -10,6 +10,6 @@ The app that helps you remember
 5. Make a list summary (time, number of tasks, number completed)
 6. Search for list
 
-###Bonus Tasks
+### Bonus Tasks
 7. Subtasks
 8. Group Lists
