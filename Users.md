@@ -52,8 +52,10 @@
     * From the side nav bar of the main page
     * With a button to create List
         * redirects to that list
+        
     
 ### Edit Task
 * As a logged in user, I want to be able to edit a task I have already created
     * By clicking on the task in any of my lists
         * And editing any of the values from Create Task
+  
