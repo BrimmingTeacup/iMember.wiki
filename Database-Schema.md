@@ -41,4 +41,4 @@
 * `listId` references `lists` table
 
 
-[[database_schema.png]]
+[[database_schema.jpg]]
