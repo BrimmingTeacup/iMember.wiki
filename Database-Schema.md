@@ -5,7 +5,7 @@
 |column name | data type | details |
 | ---------- | --------- | ------- |
 | id         | integer   | not null, pk |
-| username   | string    | not null |
+| username   | string    | not null, unique |
 | email      | string    | not null, indexed, unique |
 | created_at | datetime  | not null | 
 | updated_at | datetime  | not null | 
