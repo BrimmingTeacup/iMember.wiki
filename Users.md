@@ -45,7 +45,6 @@
         * Repeat
         * Location
         * Time estimate
-        * Give to ```other user```
         
 ### Create List
 * As a logged in user, I want to be able to Create a named List to add tasks to.
