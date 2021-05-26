@@ -9,7 +9,7 @@
 | email      | string    | not null, indexed, unique |
 | created_at | datetime  | not null | 
 | updated_at | datetime  | not null | 
-| hashed password | string | not null | 
+| hashed_password | string | not null | 
 
 * index on `email, unique: true`
 
@@ -18,7 +18,7 @@
 | ---------- | --------- | ------- |
 | id         | integer   | not null, pk |
 | name       | string    | not null | 
-| userId     | integer    | not null, fk |
+| user_Id     | integer    | not null, fk |
 | created_at | datetime  | not null | 
 | updated_at | datetime  | not null | 
 
@@ -29,7 +29,7 @@
 | ---------- | --------- | ------- |
 | id         | integer   | not null, pk |
 | content    | string    | not null |
-| listId     | integer   | not null, fk |
+| list_Id     | integer   | not null, fk |
 | dueDate    | datetime  | |
 | startDate  | datetime  | |
 | priority   | boolean   | not null |
