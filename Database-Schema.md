@@ -41,5 +41,5 @@
 * `listId` references `lists` table
 
 
-[[database_schema.jpg]]
+
 ![](https://github.com/BrimmingTeacup/iMember/blob/main/database_schema.jpg)
