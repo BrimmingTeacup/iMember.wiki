@@ -1,0 +1,41 @@
+# Database Schema
+
+***
+## `users`
+|column name | data type | details |
+| ---------- | --------- | ------- |
+| id         | integer   | not null, pk |
+| username   | string    | not null |
+| email      | string    | not null, indexed, unique |
+| created_at | datetime  | not null | 
+| updated_at | datetime  | not null | 
+| hashed password | string | not null | 
+
+* index on `email, unique: true`
+
+## `lists`
+|column name | data type | details |
+| ---------- | --------- | ------- |
+| id         | integer   | not null, pk |
+| name       | string    | not null | 
+| userId     | integer    | not null, fk |
+| created_at | datetime  | not null | 
+| updated_at | datetime  | not null | 
+
+* `userId` references `users` table
+
+## `tasks`
+|column name | data type | details |
+| ---------- | --------- | ------- |
+| id         | integer   | not null, pk |
+| content    | string    | not null |
+| listId     | integer   | not null, fk |
+| dueDate    | datetime  | |
+| startDate  | datetime  | |
+| priority   | boolean   | not null |
+| repeat     | boolean   | not null | 
+| location   | string    | | 
+| created_at | datetime  | not null | 
+| updated_at | dateimte  | not null | 
+
+* `listId` references `lists` table
