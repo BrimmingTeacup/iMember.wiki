@@ -44,7 +44,7 @@
         * Add to List or add Tag
         * Repeat
         * Location
-        * Time estimate
+        * Time estimate (maybe?)
         
 ### Create List
 * As a logged in user, I want to be able to Create a named List to add tasks to.
