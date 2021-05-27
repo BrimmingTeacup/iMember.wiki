@@ -11,13 +11,13 @@
    1. A logged in User can search for one or more specific lists
 
 ### Bonus Tasks
-7. Subtasks
+5. Subtasks
    1. A logged in User can assign subtasks to a specific task
 
 ### Above and Beyond
-8. Group Lists
+6. Group Lists
    1. A logged in User can can invite another person to view and edit a list via email.
    2. A logged in User can can get invited to view and edit another User's list.
-9. Animations
-10. Relaxing sounds
+7. Animations
+8. Relaxing sounds
        1. A logged in User can toggle on and off a Relaxing Sound feature.
