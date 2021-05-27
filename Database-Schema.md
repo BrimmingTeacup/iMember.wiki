@@ -36,7 +36,7 @@
 | repeat     | boolean   | not null | 
 | location   | string    | | 
 | created_at | datetime  | not null | 
-| updated_at | dateimte  | not null | 
+| updated_at | datetime  | not null | 
 
 * `listId` references `lists` table
 
