@@ -7,7 +7,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### iMember Login
 * A user may login.
-    * ```GET/api/users/:id```
+    * ```POST /api/users/:id```
 
 ### iMember Lists
 * A logged-in user may create/edit/delete one of their lists, revising the list of visible lists without causing a refresh/redirect.
