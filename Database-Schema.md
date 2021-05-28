@@ -30,6 +30,7 @@
 | id         | integer   | not null, pk |
 | content    | string    | not null |
 | list_Id     | integer   | not null, fk |
+| user_Id     | integer   | not null, fk |
 | dueDate    | datetime  | |
 | startDate  | datetime  | |
 | priority   | boolean   | not null |
