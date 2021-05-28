@@ -40,6 +40,7 @@
 | updated_at | datetime  | not null | 
 
 * `listId` references `lists` table
+* `userId` references `users` table
 
 
 
